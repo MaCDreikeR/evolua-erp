@@ -1,6 +1,6 @@
 # Evolua ERP — vitrine técnica
 
-SaaS de gestão para pequenos negócios (barbearias, salões e prestadores de serviço), feito por mim do zero: app mobile, web e backend. Está em produção, com assinantes pagantes.
+SaaS de gestão para pequenos negócios (barbearias, salões e prestadores de serviço), feito por mim do zero: app mobile, web e backend. Está em produção, com assinantes.
 
 > O código-fonte do produto é privado. Este repositório mostra a arquitetura, as decisões técnicas e trechos representativos (simplificados, sem segredos).
 
